@@ -291,9 +291,9 @@ Below is an outline of the proof that transversal matroids satisfy the exchange 
 
 - Consider $X, Y\in\mathcal{I}$ where $|X|\gt|Y|$. Let $A, B$ be matchings that saturate $X, Y$, respectively.
 - The symmetric difference of $A, B$ is a subgraph of $G$ in which connected components are either
-  - an isolated vertex;
-  - a path alternating between $A$-edges and $B$-edges; or
-  - an even-length cycle alternating between $A$-edges and $B$-edges.
+    - an isolated vertex;
+    - a path alternating between $A$-edges and $B$-edges; or
+    - an even-length cycle alternating between $A$-edges and $B$-edges.
 - Since $|A|=|X|\gt|Y|=|B|$, the subgraph must contain more $A$-edges than $B$-edges. In particular, there exists a path $P$ whose edges originate from $A, B, A, \dots, A$.
 - Let $P_A, P_B$ be the set of $A$-edges and $B$-edges in $P$, respectively. Then $(B\cup P_A)\setminus P_B$ is a matching that saturates $Y\cup\lbrace x\rbrace$ where $x\in X\setminus Y$ is an endpoint of $P$.
 
