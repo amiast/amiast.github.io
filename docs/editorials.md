@@ -13,6 +13,13 @@ Below are my unofficial editorials published on AtCoder.
 |[NDPC](https://atcoder.jp/contests/ndpc)|[S - Two doors](https://atcoder.jp/contests/ndpc/tasks/ndpc2026_s)|-|[図解](https://atcoder.jp/contests/ndpc/editorial/24832)||
 |[ABC457](https://atcoder.jp/contests/abc457)|[G - Catch All Apples](https://atcoder.jp/contests/abc457/tasks/abc457_g)|-|[ユーザ解説](https://atcoder.jp/contests/abc457/editorial/20143)||
 |[ABC468](https://atcoder.jp/contests/abc468)|[D - Pre-Palindrome](https://atcoder.jp/contests/abc468/tasks/abc468_d)|-|[ユーザ解説](https://atcoder.jp/contests/abc468/editorial/24794)||
+|[ABC487](https://atcoder.jp/contests/abc487)|[E - D//v//sible](https://atcoder.jp/contests/abc487/tasks/abc487_e)|[User Editorial](https://atcoder.jp/contests/abc487/editorial/30241)|[ユーザ解説](https://atcoder.jp/contests/abc487/editorial/30240)||
+
+Below are my unofficial editorials published on yukicoder.
+
+| Contest | Problem | Link (Japanese) | Notes |
+|---|---|---|---|
+|[Advent Calendar Contest 2026](https://yukicoder.me/contests/634)|[No.3879 Flexible Link Network](https://yukicoder.me/problems/no/3879)|[ユーザ解説](https://yukicoder.me/problems/14266/editorial/user/23177)|Tester's solution.|
 
 ## Other editorials
 
